@@ -1,0 +1,6 @@
+{
+  "name": "Bramwell Advisory",
+  "description": "Fixed-fee monthly accounting, ZIMRA tax compliance, payroll, and USD/ZiG financial advisory for SMEs in Harare, Zimbabwe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
